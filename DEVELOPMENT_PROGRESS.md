@@ -8,7 +8,7 @@
 ## Project status
 
 - [x] Stage 0 — Source inspection and architecture planning
-- [ ] Stage 1 — Original ATYRO CLOUD design system (awaiting approval)
+- [x] Stage 1 — Original ATYRO CLOUD design system (tokens and specification authored; integration/visual QA pending)
 - [ ] Stage 2 — Background, colors and global layout
 - [ ] Stage 3 — Sidebar and navigation
 - [ ] Stage 4 — Premium dashboard
@@ -21,6 +21,10 @@
 - [ ] Stage 11 — Installation documentation and release
 
 **Stage gate:** Stop after every stage. Do not begin the next stage until Tanveer explicitly approves it. Development and testing must use a separate staging environment, never the live production panel.
+
+## Stage 1 — Original design system
+
+Created the initial framework-neutral design token stylesheet at `theme/tokens/atyro.css` and its specification at `docs/DESIGN-SYSTEM.md`. The stylesheet defines the requested black/crimson palette, semantic surfaces, typography scale, spacing, radii, restrained elevation, motion, focus states, and dark/light/AMOLED token modes. It is not yet imported into Pterodactyl; no Panel behavior or production files were changed. Validation is limited to source review because this repository does not contain a checked-out Panel build or a frontend test harness.
 
 ## Stage 0 — Source inspection
 
