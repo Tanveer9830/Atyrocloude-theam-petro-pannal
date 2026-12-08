@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en" data-atyro-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08090C"><title>ATYRO CLOUD — Dashboard Preview</title>
+<link rel="stylesheet" href="../theme/tokens/atyro.css"><link rel="stylesheet" href="atyro-preview.css">
+</head>
+<body><div class="app-shell">
+<aside class="sidebar" id="sidebar"><a class="brand" href="#"><span class="brand-mark">A</span><span><b>ATYRO <i>CLOUD</i></b><small>HOSTING</small></span></a>
+<nav aria-label="Main navigation"><a class="nav-link active" href="#dashboard">◈ &nbsp;Dashboard</a><a class="nav-link" href="#servers">▤ &nbsp;My Servers</a><a class="nav-link" href="#account">♙ &nbsp;Account Settings</a><a class="nav-link" href="#api">⌘ &nbsp;API Credentials</a><a class="nav-link" href="#ssh">⌁ &nbsp;SSH Keys</a><a class="nav-link" href="#activity">◷ &nbsp;Activity Logs</a><a class="nav-link" href="#support">✉ &nbsp;Support</a></nav>
+<div class="sidebar-bottom"><div class="user-chip"><span class="avatar">T</span><span><b>Tanveer</b><small>Preview account</small></span></div><small class="credit">ATYRO CLOUD · MADE BY TANVEER</small></div></aside>
+<main class="main"><header class="topbar"><button class="mobile-menu" id="menuToggle" aria-label="Toggle navigation">☰</button><div class="crumb">Workspace <span>/</span> Dashboard</div><div class="top-actions"><span class="status-dot"></span> Preview mode <span class="avatar small">T</span></div></header>
+<section class="hero" id="dashboard"><div><p class="eyebrow">ATYRO CLOUD HOSTING</p><h1>Welcome back, Tanveer <span>✦</span></h1><p class="muted">Your infrastructure overview, in one place.</p></div><button class="primary" id="createServer">＋ Create server</button></section>
+<div class="notice"><b>Design preview</b><span>Sample interface only — no live Pterodactyl data or server controls are connected.</span></div>
+<section class="stats-grid"><article class="stat-card"><span class="stat-icon">▤</span><small>Total servers</small><strong>—</strong><em>Connect a Panel to load data</em></article><article class="stat-card"><span class="stat-icon">◉</span><small>Running servers</small><strong>—</strong><em>Live status unavailable</em></article><article class="stat-card"><span class="stat-icon">⌁</span><small>Resource usage</small><strong>—</strong><em>Waiting for API connection</em></article></section>
+<section class="content-grid"><article class="panel-card" id="servers"><div class="section-heading"><div><p class="eyebrow">YOUR INFRASTRUCTURE</p><h2>My servers</h2></div><label class="search">⌕ <input id="serverSearch" placeholder="Search servers" aria-label="Search servers"></label></div><div class="empty-state"><span class="empty-icon">▣</span><h3>No connected server data</h3><p>This preview does not connect to a Panel API. Real server cards will be enabled after integration and testing.</p></div></article>
+<aside class="panel-card" id="activity"><p class="eyebrow">SYSTEM</p><h2>Activity</h2><div class="activity-empty"><span class="pulse"></span><p>Activity feed will appear when connected to your Panel.</p></div><div class="support-card" id="support"><span class="support-symbol">✦</span><b>Need a hand?</b><p>Support URL and Discord invite will be configurable in branding settings.</p></div></aside></section>
+<footer>© <span id="year"></span> ATYRO CLOUD HOSTING <span>·</span> Made by Tanveer</footer></main></div><script src="atyro-preview.js"></script></body></html>
