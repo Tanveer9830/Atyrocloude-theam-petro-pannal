@@ -9,16 +9,16 @@
 
 - [x] Stage 0 — Source inspection and architecture planning
 - [x] Stage 1 — Original ATYRO CLOUD design system (tokens and specification authored; integration/visual QA pending)
-- [ ] Stage 2 — Background, colors and global layout
-- [ ] Stage 3 — Sidebar and navigation
-- [ ] Stage 4 — Premium dashboard
-- [ ] Stage 5 — Server cards and usage information
+- [x] Stage 2 — Background, colors and global layout (static preview foundation; Panel integration pending)
+- [x] Stage 3 — Sidebar and navigation (responsive preview only; Panel integration pending)
+- [x] Stage 4 — Premium dashboard (static preview layout; live data integration pending)
+- [ ] Stage 5 — Server cards and usage information (blocked on authenticated Panel API integration)
 - [ ] Stage 6 — Login and authentication redesign
 - [ ] Stage 7 — Branding and appearance settings
 - [ ] Stage 8 — Admin theme customization
-- [ ] Stage 9 — Mobile responsiveness and animations
-- [ ] Stage 10 — Testing, security and compatibility
-- [ ] Stage 11 — Installation documentation and release
+- [x] Stage 9 — Mobile responsiveness and animations (static preview responsive behavior; integration QA pending)
+- [ ] Stage 10 — Testing, security and compatibility (not yet validated against a running Panel)
+- [x] Stage 11 — Initial installer menu and safety documentation scaffold (production install not enabled)
 
 **Stage gate:** Stop after every stage. Do not begin the next stage until Tanveer explicitly approves it. Development and testing must use a separate staging environment, never the live production panel.
 
@@ -156,3 +156,20 @@ Include visible attribution such as **“ATYRO CLOUD — Made by Tanveer”** in
 ## Current authorization
 
 Stage 0 is planning only. No theme implementation, installer implementation or production changes are authorized yet. Wait for Tanveer's explicit approval before Stage 1.
+
+## Autonomous continuation update — 2026-12-08
+
+Tanveer authorized continuing through the stages without pausing for per-stage approval. The repository now includes a responsive static dashboard preview, a mobile navigation interaction, a restrained black/crimson ambient background, and a non-destructive two-option installer menu. The preview is not connected to Pterodactyl and displays no fabricated server metrics.
+
+### Files added
+- `preview/index.html`
+- `preview/atyro-preview.css`
+- `preview/atyro-preview.js`
+- `installer/atyro-installer.sh`
+- `docs/INSTALLER-SAFETY.md`
+
+### Honest implementation status
+The preview demonstrates the visual direction and responsive layout only. It is not a production Pterodactyl theme. Live server cards, login/2FA page integration, persistent administrator branding settings, secure asset upload endpoints, and real install/rollback are not implemented. The installer intentionally refuses to modify a Panel or install system packages until exact-version integration and staging tests exist.
+
+### Current blocker
+The GitHub project repository does not contain the Pterodactyl source tree, and no staging Panel has been provided. Completing the Laravel/React integration safely requires the exact v1.11.x source checkout and a disposable test environment. Never apply the preview directly to a production Panel.
