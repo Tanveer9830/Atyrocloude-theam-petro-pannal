@@ -1,0 +1,136 @@
+/*
+ * ATYRO CLOUD HOSTING — Design System
+ * Made by Tanveer
+ * Stage 1: foundational design tokens only.
+ *
+ * This file is intentionally framework-neutral and does not override
+ * Pterodactyl components until a later integration stage.
+ */
+
+:root,
+[data-atyro-theme="dark"] {
+  color-scheme: dark;
+
+  /* Brand palette */
+  --atyro-black-950: #08090C;
+  --atyro-black-900: #0B0B0F;
+  --atyro-charcoal-850: #121218;
+  --atyro-surface-800: #16161D;
+  --atyro-crimson-600: #DC2626;
+  --atyro-crimson-800: #991B1B;
+
+  /* Semantic colors */
+  --atyro-bg: var(--atyro-black-950);
+  --atyro-bg-elevated: var(--atyro-black-900);
+  --atyro-surface: var(--atyro-charcoal-850);
+  --atyro-surface-raised: var(--atyro-surface-800);
+  --atyro-primary: var(--atyro-crimson-600);
+  --atyro-primary-strong: var(--atyro-crimson-800);
+  --atyro-text: #FFFFFF;
+  --atyro-text-muted: #92929E;
+  --atyro-border: #26232A;
+  --atyro-focus: #F87171;
+  --atyro-success: #22C55E;
+  --atyro-warning: #F59E0B;
+  --atyro-danger: #EF4444;
+
+  /* Typography */
+  --atyro-font-sans: Inter, ui-sans-serif, system-ui, -apple-system,
+    BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --atyro-font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --atyro-text-xs: 0.75rem;
+  --atyro-text-sm: 0.875rem;
+  --atyro-text-base: 1rem;
+  --atyro-text-lg: 1.125rem;
+  --atyro-text-xl: 1.25rem;
+  --atyro-text-2xl: 1.5rem;
+  --atyro-text-3xl: 1.875rem;
+  --atyro-leading-tight: 1.2;
+  --atyro-leading-normal: 1.5;
+
+  /* Spacing scale (4px base) */
+  --atyro-space-1: 0.25rem;
+  --atyro-space-2: 0.5rem;
+  --atyro-space-3: 0.75rem;
+  --atyro-space-4: 1rem;
+  --atyro-space-5: 1.25rem;
+  --atyro-space-6: 1.5rem;
+  --atyro-space-8: 2rem;
+  --atyro-space-10: 2.5rem;
+  --atyro-space-12: 3rem;
+  --atyro-space-16: 4rem;
+
+  /* Shape */
+  --atyro-radius-sm: 0.375rem;
+  --atyro-radius-md: 0.625rem;
+  --atyro-radius-lg: 0.875rem;
+  --atyro-radius-xl: 1.125rem;
+  --atyro-radius-pill: 9999px;
+
+  /* Elevation: restrained, low-contrast shadows */
+  --atyro-shadow-card: 0 8px 28px rgb(0 0 0 / 24%);
+  --atyro-shadow-overlay: 0 18px 56px rgb(0 0 0 / 42%);
+  --atyro-shadow-crimson: 0 0 24px rgb(220 38 38 / 10%);
+
+  /* Motion */
+  --atyro-duration-fast: 120ms;
+  --atyro-duration-normal: 180ms;
+  --atyro-duration-slow: 260ms;
+  --atyro-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Layering */
+  --atyro-z-dropdown: 100;
+  --atyro-z-sticky: 200;
+  --atyro-z-overlay: 400;
+  --atyro-z-modal: 500;
+  --atyro-z-toast: 600;
+}
+
+/*
+ * Light mode is an optional future mode. The official default remains
+ * deep black and crimson; mode selection will be wired in a later stage.
+ */
+[data-atyro-theme="light"] {
+  color-scheme: light;
+  --atyro-bg: #F5F5F7;
+  --atyro-bg-elevated: #FFFFFF;
+  --atyro-surface: #FFFFFF;
+  --atyro-surface-raised: #FFFFFF;
+  --atyro-text: #17171C;
+  --atyro-text-muted: #62626F;
+  --atyro-border: #E3E1E6;
+  --atyro-shadow-card: 0 8px 28px rgb(20 20 30 / 8%);
+  --atyro-shadow-overlay: 0 18px 56px rgb(20 20 30 / 16%);
+}
+
+/* AMOLED mode keeps the deepest black surfaces. */
+[data-atyro-theme="amoled"] {
+  color-scheme: dark;
+  --atyro-bg: #000000;
+  --atyro-bg-elevated: #000000;
+  --atyro-surface: #050505;
+  --atyro-surface-raised: #090909;
+  --atyro-border: #202020;
+}
+
+/* Optional base class: apply only to ATYRO-owned surfaces. */
+.atyro-surface {
+  color: var(--atyro-text);
+  background: var(--atyro-surface);
+  border: 1px solid var(--atyro-border);
+  border-radius: var(--atyro-radius-lg);
+  box-shadow: var(--atyro-shadow-card);
+}
+
+.atyro-focusable:focus-visible {
+  outline: 2px solid var(--atyro-focus);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --atyro-duration-fast: 0ms;
+    --atyro-duration-normal: 0ms;
+    --atyro-duration-slow: 0ms;
+  }
+}
